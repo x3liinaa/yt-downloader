@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="/static/index.js" defer></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MediaClap</title>
+</head>
+<body>
+    <div class="queue-wrapper">
+        <button id="queue-toggle" class="queue-btn">
+            <i class="ph-bold ph-list"></i>
+            <div id="queue-badge" class="queue-badge"></div>
+        </button>
+        
+        <div id="queue-dropdown" class="queue-dropdown">
+            <div class="queue-header">
+                <span>downloads</span>
+                <button id="clear-queue" class="clear-btn"><i class="ph-bold ph-x"></i> clear</button>
+            </div>
+            <div id="queue-list" class="queue-list">
+                <div id="empty-queue" style="text-align: center; color: rgba(255,255,255,0.3); font-size: 0.85rem; padding: 1rem 0;">queue is empty</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="app-wrapper">
+        <header>
+            <h1>MediaClap</h1>
+        </header>
+
+        <main>
+            <div class="input-wrapper">
+                <i class="ph-bold ph-link input-icon"></i>
+                <input type="text" id="url-input" placeholder="paste your link here..." autocomplete="off" spellcheck="false">
+            </div>
+
+            <div class="controls">
+                <div class="toggle-group">
+                    <button id="btn-video" class="toggle-btn active">
+                        <i class="ph-bold ph-film-strip"></i> video
+                    </button>
+                    <button id="btn-audio" class="toggle-btn">
+                        <i class="ph-bold ph-music-notes"></i> audio
+                    </button>
+                </div>
+
+                <button id="btn-download" class="action-btn">
+                    <i class="ph-bold ph-download-simple"></i> grab it!
+                </button>
+            </div>
+
+            <div id="error-message" class="error-text">something went wrong!</div>
+        </main>
+    </div>
+
+    <footer>
+        <p id="gizeh-quote"></p>
+    </footer>
+</body>
+</html>
